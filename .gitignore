@@ -1,0 +1,10 @@
+.venv/
+.DS_Store
+__pycache__/
+MDs For Learning/
+*.md
+!README.md
+SQL Practice/o2c-sql-reconciliation/
+SQL Practice/solo-rep-1-payouts/
+SQL Practice/sql-3way-reconciliation-practice/
+*.db

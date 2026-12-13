@@ -1,0 +1,11 @@
+sf_order_id,customer_name,close_date,gross_amount,discount_amount,stage
+SF-1001,Acme Corp,2026-11-03,5000.00,0.00,Closed Won
+ sf-1002 ,Globex Inc,2026-11-05,3200.00,200.00,Closed Won
+SF1003,Initech,2026-11-10,4500.00,0.00,Closed Won
+SF-1004,Umbrella Corp,2026-11-12,8000.00,500.00,Closed Won
+sf-1005,Stark Industries,2026-11-15,12000.00,0.00,Closed Won
+SF-1006,Wayne Enterprises,2026-11-18,6500.00,500.00,Closed Won
+SF-1007,Cyberdyne Systems,2026-11-22,2500.00,0.00,Closed Won
+SF-1008,Soylent Corp,2026-11-25,4000.00,0.00,Closed Won
+SF-1009,Massive Dynamic,2026-11-30,9000.00,0.00,Closed Won
+SF-1010,Hooli,2026-11-30,3500.00,0.00,Closed Won

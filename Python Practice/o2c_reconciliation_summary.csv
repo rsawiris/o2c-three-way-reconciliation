@@ -1,0 +1,7 @@
+recon_status,transaction_count,total_sf_gross,total_sf_discount,total_sf_net,total_ns_invoiced,total_st_gross,total_st_fees,total_st_net_cash,total_sf_st_variance,total_ns_st_variance,total_ns_sf_variance
+Reconciled In Period,6,35200.0,700.0,34500.0,34500.0,34500.0,1002.6,33497.4,0.0,0.0,0.0
+Month End Timing Delay,1,9000.0,0.0,9000.0,9000.0,9000.0,261.3,8738.7,0.0,0.0,0.0
+SF/NS Amount Variance,1,8000.0,500.0,7500.0,7250.0,7250.0,210.55,7039.45,250.0,0.0,-250.0
+Missing NS Invoice,1,3500.0,0.0,3500.0,0.0,0.0,0.0,0.0,3500.0,0.0,-3500.0
+Missing Stripe Payout,1,2500.0,0.0,2500.0,2500.0,0.0,0.0,0.0,2500.0,2500.0,0.0
+Missing Sales Order,1,0.0,0.0,0.0,1800.0,1800.0,52.5,1747.5,-1800.0,0.0,1800.0

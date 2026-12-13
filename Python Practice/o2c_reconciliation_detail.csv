@@ -1,0 +1,12 @@
+salesforce_order_id,stripe_payment_ct,netsuite_invoice_id,sf_gross_sale_amount,sf_discount_amount,sf_net_amount,ns_invoice_amount,st_gross_payout,total_st_fee,net_st_payout,sf_st_variance,ns_st_variance,ns_sf_variance,recon_status
+SF1001,1,INV2001,5000.0,0.0,5000.0,5000.0,5000.0,145.3,4854.7,0.0,0.0,0.0,Reconciled In Period
+SF1002,1,INV2002,3200.0,200.0,3000.0,3000.0,3000.0,87.3,2912.7,0.0,0.0,0.0,Reconciled In Period
+SF1003,1,INV2003,4500.0,0.0,4500.0,4500.0,4500.0,130.8,4369.2,0.0,0.0,0.0,Reconciled In Period
+SF1004,1,INV2004,8000.0,500.0,7500.0,7250.0,7250.0,210.55,7039.45,250.0,0.0,-250.0,SF/NS Amount Variance
+SF1005,2,INV2005,12000.0,0.0,12000.0,12000.0,12000.0,348.6,11651.4,0.0,0.0,0.0,Reconciled In Period
+SF1006,1,INV2006,6500.0,500.0,6000.0,6000.0,6000.0,174.3,5825.7,0.0,0.0,0.0,Reconciled In Period
+SF1007,0,INV2007,2500.0,0.0,2500.0,2500.0,0.0,0.0,0.0,2500.0,2500.0,0.0,Missing Stripe Payout
+SF1008,1,INV2008,4000.0,0.0,4000.0,4000.0,4000.0,116.3,3883.7,0.0,0.0,0.0,Reconciled In Period
+SF1009,1,INV2009,9000.0,0.0,9000.0,9000.0,9000.0,261.3,8738.7,0.0,0.0,0.0,Month End Timing Delay
+Missing Sales Order,1,INV2011,0.0,0.0,0.0,1800.0,1800.0,52.5,1747.5,-1800.0,0.0,1800.0,Missing Sales Order
+SF1010,0,Missing NS Invoice,3500.0,0.0,3500.0,0.0,0.0,0.0,0.0,3500.0,0.0,-3500.0,Missing NS Invoice
