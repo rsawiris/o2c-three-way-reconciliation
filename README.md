@@ -62,3 +62,8 @@ This repository implements a **two-layer control framework** across all three sy
 * **`SQL Practice/SQL_Portfolio_Project/`** — Database DDL/seed script (`01_schema_and_seed.sql`) and multi-CTE reconciliation view (`02_o2c_reconciliation.sql`) using `FULL OUTER JOIN`, `ROW_NUMBER()`, and `CASE WHEN` exception routing.
 * **`Python Practice/`** — Vectorized `pandas` and `NumPy` reconciliation pipeline (`o2c_reconciliation.py`), raw CSV inputs, `requirements.txt`, and exported detail/summary CSVs.
 * **`Excel Practice/`** — Non-destructive close workbook (`o2c_three_way_reconciliation.xlsx`) built with dynamic arrays (`UNIQUE`, `VSTACK`), `XLOOKUP`, `SUMIFS`, `IFS`, PivotTables, conditional formatting, and executive summary tab screenshots.
+
+---
+
+> *Note: All transaction records, customer IDs, and ledger tables in this repository use synthetic B2B SaaS sample data modeled to replicate real-world Order-to-Cash edge cases.*
+
